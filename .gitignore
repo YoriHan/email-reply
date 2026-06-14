@@ -1,0 +1,5 @@
+gmail-token.json
+email-reply-config.json
+client_secret_*.json
+*.json
+!config.example.json

@@ -1,0 +1,8 @@
+{
+  "name": "Your Name",
+  "email": "you@example.com",
+  "company": "Your Company",
+  "role": "Your Role",
+  "credentials_path": "~/.claude/gmail-credentials.json",
+  "fetch_count": 15
+}
